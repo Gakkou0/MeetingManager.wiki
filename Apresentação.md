@@ -1,17 +1,17 @@
 # [EQUIPE](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
-[Francisco Hugo](MeetingManger/wiki/Apresentação#francisco-hugo)
+[Francisco Hugo](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
-[Natan Sales](MeetingManger/wiki/Apresentação#francisco-hugo)
+[Natan Sales](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
-[Lucas Lima Cavalcante](MeetingManger/wiki/Apresentação#natan-sales)
+[Lucas Lima Cavalcante](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
-[Gilson Filho](MeetingManger/wiki/Apresentação#gilson-filho)
+[Gilson Filho](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
-[Thalyson Ferreira Chagas](MeetingManger/wiki/Apresentação#francisco-hugo)
+[Thalyson Ferreira Chagas](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
