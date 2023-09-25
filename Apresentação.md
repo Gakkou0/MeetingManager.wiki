@@ -25,3 +25,6 @@
 * Ocupação 1
 * Ocupação 2
 * Ocupação 3
+
+## [CLIENTES](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
+Gestores de Empresas, Coordenadores de Escolas e Empresas no geral.
