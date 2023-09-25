@@ -2,7 +2,7 @@
 ***
 
 [Francisco Hugo](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
-***
+**
 
 [Natan Sales](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
