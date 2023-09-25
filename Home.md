@@ -1,5 +1,7 @@
 # Sistema de gerenciamento de reuniões
 
+![Imagem da Logo](https://github.com/Gakkou0/MeetingManager/blob/main/Logo.jpg)
+
 ## Problema:
 Gerenciar reuniões dentro das empresas é complexo e cansativo para a pessoa que gerencia.
 
