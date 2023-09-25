@@ -1,18 +1,17 @@
 # [EQUIPE](MeetingManger/wiki/Apresentação)
 ***
 
-[Francisco Hugo de Souza](MeetingManger/wiki/Apresentação#wermeson-rocha)
+[Francisco Hugo](MeetingManger/wiki/Apresentação#francisco-hugo)
 ***
 
-Victor Natan Amorim Sales
+[Natan Sales](MeetingManger/wiki/Apresentação#francisco-hugo)
 ***
 
-Lucas Lima Cavalcante
+[Lucas Lima Cavalcante](MeetingManger/wiki/Apresentação#natan-sales)
 ***
 
-Gilson Lima Mourão Filho
+[Gilson Filho](MeetingManger/wiki/Apresentação#gilson-filho)
 ***
 
-Thalyson Ferreira Chagas
+[Thalyson Ferreira Chagas](MeetingManger/wiki/Apresentação#francisco-hugo)
 ***
-
