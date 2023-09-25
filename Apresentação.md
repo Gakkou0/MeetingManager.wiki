@@ -1,4 +1,4 @@
-# [EQUIPE](MeetingManger/wiki/Apresentação)
+# [EQUIPE](https://github.com/Gakkou0/MeetingManager/wiki/Apresentação)
 ***
 
 [Francisco Hugo](MeetingManger/wiki/Apresentação#francisco-hugo)
