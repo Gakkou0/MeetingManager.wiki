@@ -1,4 +1,4 @@
 ## Modelo de Domínio
-![image](https://github.com/Gakkou0/MeetingManager/assets/100134755/29943f8c-8d28-491a-84f9-caef08fc0c86)
+![image](https://github.com/Gakkou0/MeetingManager/assets/100134755/40018e72-df02-441a-8e33-5344d176f997)
 
 ## Diagramas de Sequência
