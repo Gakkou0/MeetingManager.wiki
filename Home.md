@@ -72,5 +72,3 @@ Gestores de Empresas, Coordenadores de Escolas e Empresas no geral
 6. **Documentação e Suporte:**
    - Deve haver documentação de ajuda acessível aos usuários.
    - Suporte técnico eficaz deve estar disponível para resolver problemas e responder a perguntas dos usuários.
-
-Esses requisitos funcionais e não funcionais fornecem diretrizes importantes para o desenvolvimento de um sistema de gerenciamento de reuniões robusto e eficiente. Eles garantem que o sistema atenda às necessidades dos usuários e funcione de forma confiável e segura.
